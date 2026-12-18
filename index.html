@@ -854,6 +854,21 @@
       <div class="wrap">
         <div class="sidework-grid">
 
+          <button class="sidework-card" type="button" data-project="wasup" aria-label="View Wasup Thailand trip planner case study">
+            <span class="sidework-logo"><img src="assets/wasup-logo.svg" alt="Wasup logo"></span>
+            <div class="sidework-content">
+              <h3 class="sidework-title">Wasup Thailand Trip Planner</h3>
+            <p class="sidework-desc">AI trip planner for Thailand, live for Chiang Mai and Phuket.</p>
+            <ul class="sidework-features">
+              <li>Wasup AI plans every day from your wishes</li>
+              <li>Drag-and-drop day planner on a map</li>
+              <li>2,800+ hotels with cost per person</li>
+              <li>English, Thai and Chinese</li>
+            </ul>
+            <span class="sidework-cta">View full case study &nbsp;&rarr;</span>
+            </div>
+          </button>
+
           <button class="sidework-card" type="button" data-project="hospital" aria-label="View hospital booking system case study">
             <span class="sidework-logo"><img src="assets/asset-002.png" alt="IV Team, Vimut Hospital logo"></span>
             <div class="sidework-content">
@@ -896,6 +911,181 @@
           </button>
 
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WASUP TRIP PLANNER: DETAIL -->
+  <section class="view" id="view-wasup-detail" data-view="wasup-detail">
+    <div class="wrap detail-top">
+      <button class="back-link" type="button" data-target="portfolio">&larr; &nbsp;Back to portfolio</button>
+    </div>
+
+    <div class="wrap detail-hero">
+      <div class="detail-logo-badge"><img src="assets/wasup-logo.svg" alt="Wasup logo"></div>
+      <h1 class="detail-title">Wasup Thailand Trip Planner</h1>
+      <p class="detail-subtitle">
+        An AI trip planner for travelling across Thailand. Pick a destination, tell it about your trip, and
+        Wasup AI builds every day for you on a map, with hotels, costs and distances worked out.
+      </p>
+      <div class="detail-tags">
+        <span class="detail-tag">AI trip planning</span>
+        <span class="detail-tag">Trip planner</span>
+        <span class="detail-tag">Interactive map</span>
+        <span class="detail-tag">TAT open data API</span>
+        <span class="detail-tag">Hotel data</span>
+        <span class="detail-tag">Supabase</span>
+        <span class="detail-tag">EN / TH / ZH</span>
+      </div>
+      <figure style="margin: 36px 0 0;">
+        <img src="assets/wasup-planner.jpg" alt="Wasup trip planner: choose Chiang Mai or Phuket on the map and set travel style, budget, group size and days" style="display:block; width:100%; height:auto; border-radius: 18px; box-shadow: 0 10px 34px rgba(26,23,18,0.12);">
+      </figure>
+    </div>
+
+    <div class="detail-section">
+      <div class="wrap">
+        <div class="detail-section-head">
+          <h2>Why build it</h2>
+        </div>
+        <p class="detail-copy">
+          Planning a trip in Thailand usually means jumping between maps, review sites, hotel apps and blog
+          lists, then working out distances and costs by hand, and doing it all again for every city. Wasup puts
+          it in one place, for any destination, and turns it into a plan you can actually follow.
+        </p>
+      </div>
+    </div>
+
+    <div class="detail-section detail-section-alt">
+      <div class="wrap">
+        <div class="detail-section-head">
+          <h2>What we built</h2>
+        </div>
+        <p class="detail-copy">
+          A Thailand-wide data pipeline that pulls places from the Tourism Authority of Thailand open data API in
+          English and Thai, merges them with top-rated cafes and restaurants and with hotel listings across 18 Phuket areas,
+          and cleans it all into one dataset. Each new destination goes through the same pipeline: today that
+          is 1,600+ temples, beaches, cafes, restaurants and activities and 2,800+ hotels across Chiang Mai and
+          Phuket.
+        </p>
+        <p class="detail-copy">
+          On top of the data sits Wasup AI. Travellers describe their trip in their own words, and the AI reads
+          those wishes and builds a complete day-by-day plan from real places and hotels. They can also plan by
+          hand: set your travel style, budget, group size and trip length, pick an
+          area and a hotel on the map, then drag places into a day-by-day plan with time slots. It estimates the
+          cost per person (entry fees, average spend and your share of the room), and the plan can be saved,
+          shared or downloaded as a PDF. The site runs in English, Thai and Chinese, with guide pages for each
+          category to help it get found in search.
+        </p>
+
+        <div class="showcase-wrap" style="margin: 32px 0 40px;">
+          <p class="flow-title" style="margin: 0 0 16px;">Key features</p>
+          <div class="showcase-grid">
+            <div class="showcase-card">
+              <span class="showcase-icon">✨</span>
+              <h3 class="showcase-title">Plan with Wasup AI</h3>
+              <p class="showcase-desc">Describe the trip you want and Wasup AI builds every day for you. Free with an account, with a limit of 5 AI plans per day to keep running costs under control.</p>
+            </div>
+            <div class="showcase-card">
+              <span class="showcase-icon">🗺️</span>
+              <h3 class="showcase-title">Map-first planning</h3>
+              <p class="showcase-desc">Choose a destination on the Thailand map, pick areas, and see every temple, beach, cafe, restaurant and hotel, with the distance between each stop.</p>
+            </div>
+            <div class="showcase-card">
+              <span class="showcase-icon">🏨</span>
+              <h3 class="showcase-title">Smart hotel picks</h3>
+              <p class="showcase-desc">2,800+ hotels by area, filtered by best rated, price or most reviews, plus a "Good and famous" shortlist. Prices link through to Agoda.</p>
+            </div>
+            <div class="showcase-card">
+              <span class="showcase-icon">🗓️</span>
+              <h3 class="showcase-title">Drag-and-drop days</h3>
+              <p class="showcase-desc">Move places between days and time slots, and the plan, distances and costs update as you go.</p>
+            </div>
+            <div class="showcase-card">
+              <span class="showcase-icon">💰</span>
+              <h3 class="showcase-title">Cost per person</h3>
+              <p class="showcase-desc">Entry fees, average food spend and your share of the room, added up per day and checked against your budget.</p>
+            </div>
+            <div class="showcase-card">
+              <span class="showcase-icon">📄</span>
+              <h3 class="showcase-title">Save, share and PDF</h3>
+              <p class="showcase-desc">Save trips to your account with a passwordless email login, share a link with friends, or download a designed PDF trip summary.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flow-wrap">
+          <p class="flow-title">User flow</p>
+          <div class="flow-row">
+            <div class="flow-step">
+              <span class="flow-num">1</span>
+              <span class="flow-step-title">Pick a destination</span>
+              <span class="flow-step-desc">Plus style, budget, group, days</span>
+            </div>
+            <span class="flow-arrow">&rarr;</span>
+            <div class="flow-step">
+              <span class="flow-num">2</span>
+              <span class="flow-step-title">Pick an area and hotel</span>
+              <span class="flow-step-desc">On the map, with filters</span>
+            </div>
+            <span class="flow-arrow">&rarr;</span>
+            <div class="flow-step">
+              <span class="flow-num">3</span>
+              <span class="flow-step-title">Plan with AI</span>
+              <span class="flow-step-desc">Or add places by hand</span>
+            </div>
+            <span class="flow-arrow">&rarr;</span>
+            <div class="flow-step">
+              <span class="flow-num">4</span>
+              <span class="flow-step-title">Arrange the days</span>
+              <span class="flow-step-desc">Drag and drop, costs update</span>
+            </div>
+            <span class="flow-arrow">&rarr;</span>
+            <div class="flow-step">
+              <span class="flow-num">5</span>
+              <span class="flow-step-title">Save, share or PDF</span>
+              <span class="flow-step-desc">Take the plan on the trip</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="flow-title" style="margin: 0 0 16px;">Product screenshots</p>
+        <div class="screenshot-grid" style="grid-template-columns: repeat(2, 1fr); margin-bottom: 20px;">
+          <figure class="screenshot-item">
+            <img src="assets/wasup-ai.jpg" alt="Wasup AI planning a trip: reading your wishes">
+            <figcaption>Wasup AI planning the trip</figcaption>
+          </figure>
+          <figure class="screenshot-item">
+            <img src="assets/wasup-dayplan.jpg" alt="Day planner with the route on a map, itinerary time slots and available places">
+            <figcaption>Day planner with route on the map</figcaption>
+          </figure>
+        </div>
+        <div class="screenshot-grid" style="grid-template-columns: repeat(2, 1fr); max-width: 680px; margin: 0 auto;">
+          <figure class="screenshot-item">
+            <img src="assets/wasup-pdf-1.jpg" alt="Wasup PDF trip summary with map, days and cost per person">
+            <figcaption>PDF trip summary</figcaption>
+          </figure>
+          <figure class="screenshot-item">
+            <img src="assets/wasup-pdf-2.jpg" alt="Wasup PDF itinerary page">
+            <figcaption>PDF itinerary</figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <div class="wrap">
+        <div class="detail-section-head">
+          <h2>Where it stands</h2>
+        </div>
+        <p class="detail-copy">
+          Wasup is live and free to use, with AI planning for signed-in users. It is built to cover all of
+          Thailand: Chiang Mai and Phuket are live, Bangkok is next, and more destinations follow through the
+          same data pipeline.
+        </p>
+        <p class="detail-copy">
+          <a class="btn-ghost" href="https://www.wasupthai.com" target="_blank" rel="noopener">Visit wasupthai.com &nbsp;&rarr;</a>
+        </p>
       </div>
     </div>
   </section>
@@ -1481,7 +1671,9 @@
     document.querySelectorAll('.sidework-card').forEach(function (card) {
       card.addEventListener('click', function () {
         var project = card.getAttribute('data-project');
-        if (project === 'hospital') {
+        if (project === 'wasup') {
+          showView('wasup-detail');
+        } else if (project === 'hospital') {
           showView('hospital-detail');
         } else if (project === 'dondon') {
           showView('dondon-detail');
@@ -1524,7 +1716,7 @@
     });
 
     var initial = (window.location.hash || '').replace('#', '');
-    if (['home', 'resume', 'portfolio', 'contact', 'hospital-detail', 'dondon-detail', 'noble-detail'].indexOf(initial) !== -1) {
+    if (['home', 'resume', 'portfolio', 'contact', 'wasup-detail', 'hospital-detail', 'dondon-detail', 'noble-detail'].indexOf(initial) !== -1) {
       showView(initial);
     }
   })();
